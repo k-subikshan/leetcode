@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/k-subikshan/leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/k-subikshan/leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/k-subikshan/leetcode/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/k-subikshan/leetcode/tree/master/1025-divisor-game) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/k-subikshan/leetcode/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/k-subikshan/leetcode/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/k-subikshan/leetcode/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/k-subikshan/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Two Pointers
 |  |
