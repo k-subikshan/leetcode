@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/k-subikshan/leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/k-subikshan/leetcode/tree/master/0070-climbing-stairs) |
+| [0367-valid-perfect-square](https://github.com/k-subikshan/leetcode/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/k-subikshan/leetcode/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/k-subikshan/leetcode/tree/master/1025-divisor-game) |
 ## Dynamic Programming
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/k-subikshan/leetcode/tree/master/0035-search-insert-position) |
+| [0367-valid-perfect-square](https://github.com/k-subikshan/leetcode/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/k-subikshan/leetcode/tree/master/0704-binary-search) |
 ## Trie
 |  |
