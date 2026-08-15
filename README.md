@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/k-subikshan/leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/k-subikshan/leetcode/tree/master/0070-climbing-stairs) |
+| [0342-power-of-four](https://github.com/k-subikshan/leetcode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/k-subikshan/leetcode/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/k-subikshan/leetcode/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/k-subikshan/leetcode/tree/master/1025-divisor-game) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0342-power-of-four](https://github.com/k-subikshan/leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/k-subikshan/leetcode/tree/master/0509-fibonacci-number) |
 ## Brainteaser
 |  |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/k-subikshan/leetcode/tree/master/0136-single-number) |
+| [0342-power-of-four](https://github.com/k-subikshan/leetcode/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/k-subikshan/leetcode/tree/master/0389-find-the-difference) |
 ## Hash Table
 |  |
