@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/k-subikshan/leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/k-subikshan/leetcode/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/k-subikshan/leetcode/tree/master/0704-binary-search) |
+| [1598-crawler-log-folder](https://github.com/k-subikshan/leetcode/tree/master/1598-crawler-log-folder) |
 | [1748-sum-of-unique-elements](https://github.com/k-subikshan/leetcode/tree/master/1748-sum-of-unique-elements) |
 ## Two Pointers
 |  |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/k-subikshan/leetcode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/k-subikshan/leetcode/tree/master/0392-is-subsequence) |
 | [1021-remove-outermost-parentheses](https://github.com/k-subikshan/leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [1598-crawler-log-folder](https://github.com/k-subikshan/leetcode/tree/master/1598-crawler-log-folder) |
 | [2000-reverse-prefix-of-word](https://github.com/k-subikshan/leetcode/tree/master/2000-reverse-prefix-of-word) |
 ## Binary Search
 |  |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/k-subikshan/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/k-subikshan/leetcode/tree/master/0234-palindrome-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/k-subikshan/leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [1598-crawler-log-folder](https://github.com/k-subikshan/leetcode/tree/master/1598-crawler-log-folder) |
 | [2000-reverse-prefix-of-word](https://github.com/k-subikshan/leetcode/tree/master/2000-reverse-prefix-of-word) |
 ## Tree
 |  |
