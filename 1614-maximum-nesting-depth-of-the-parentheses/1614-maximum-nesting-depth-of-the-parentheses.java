@@ -1,16 +1,14 @@
 class Solution {
     public int maxDepth(String s) {
-        int k=0;
+        int count=0;
         int max=0;
-        for(String a:s.split("")){
-            if(a.equals("(")){
-                k++;
-                max=Math.max(max,k);
+        int n=s.length();
+        for(int i=0;i<n;i++){
+            if(s.charAt(i)=='('){
+                count++;
+                max=Math.max(max,count);
             }
-            else if(a.equals(")")){
-                k--;
-            }
-           
+            else if(s.charAt(i)==')') count--;
         }
         return max;
     }
