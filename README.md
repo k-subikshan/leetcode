@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/k-subikshan/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/k-subikshan/leetcode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/k-subikshan/leetcode/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/k-subikshan/leetcode/tree/master/0844-backspace-string-compare) |
 | [2000-reverse-prefix-of-word](https://github.com/k-subikshan/leetcode/tree/master/2000-reverse-prefix-of-word) |
 ## String
 |  |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/k-subikshan/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/k-subikshan/leetcode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/k-subikshan/leetcode/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/k-subikshan/leetcode/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/k-subikshan/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1598-crawler-log-folder](https://github.com/k-subikshan/leetcode/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/k-subikshan/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/k-subikshan/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/k-subikshan/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/k-subikshan/leetcode/tree/master/0234-palindrome-linked-list) |
+| [0844-backspace-string-compare](https://github.com/k-subikshan/leetcode/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/k-subikshan/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1598-crawler-log-folder](https://github.com/k-subikshan/leetcode/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/k-subikshan/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -173,4 +176,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/k-subikshan/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/k-subikshan/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/k-subikshan/leetcode/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
