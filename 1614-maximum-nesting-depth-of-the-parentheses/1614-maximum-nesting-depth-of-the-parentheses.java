@@ -5,13 +5,12 @@ class Solution {
         for(String a:s.split("")){
             if(a.equals("(")){
                 k++;
+                max=Math.max(max,k);
             }
             else if(a.equals(")")){
                 k--;
             }
-            if(max<k){
-                max=k;
-            }
+           
         }
         return max;
     }
