@@ -3,22 +3,17 @@ class Solution {
         if(s.length()!=t.length()){
             return false;
         }
-        HashMap<Character,Integer> a=new HashMap<>();
-        HashMap<Character,Integer> a1=new HashMap<>();
+        int[] a=new int[26];
         for(int i=0;i<t.length();i++){
-            if(a.containsKey(s.charAt(i))){
-                a.put(s.charAt(i),a.get(s.charAt(i))+1);
-            }
-            else{
-                a.put(s.charAt(i),1);
-            }
-            if(a1.containsKey(t.charAt(i))){
-                a1.put(t.charAt(i),a1.get(t.charAt(i))+1);
-            }
-            else{
-                a1.put(t.charAt(i),1);
-            }
+            a[s.charAt(i)-'a']++;
+            a[t.charAt(i)-'a']--;
         }
-        return a.equals(a1);
+        for(int i:a){
+            if(i!=0){
+                return false;
+            }
+
+        }
+        return true;
     }
 }
