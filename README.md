@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/k-subikshan/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/k-subikshan/leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/k-subikshan/leetcode/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/k-subikshan/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0704-binary-search](https://github.com/k-subikshan/leetcode/tree/master/0704-binary-search) |
 | [1598-crawler-log-folder](https://github.com/k-subikshan/leetcode/tree/master/1598-crawler-log-folder) |
 | [1748-sum-of-unique-elements](https://github.com/k-subikshan/leetcode/tree/master/1748-sum-of-unique-elements) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/k-subikshan/leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/k-subikshan/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/k-subikshan/leetcode/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/k-subikshan/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/k-subikshan/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/k-subikshan/leetcode/tree/master/0389-find-the-difference) |
 | [1748-sum-of-unique-elements](https://github.com/k-subikshan/leetcode/tree/master/1748-sum-of-unique-elements) |
@@ -119,15 +121,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/k-subikshan/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/k-subikshan/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/k-subikshan/leetcode/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/k-subikshan/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/k-subikshan/leetcode/tree/master/0389-find-the-difference) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/k-subikshan/leetcode/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/k-subikshan/leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/k-subikshan/leetcode/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/k-subikshan/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/k-subikshan/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [1748-sum-of-unique-elements](https://github.com/k-subikshan/leetcode/tree/master/1748-sum-of-unique-elements) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -197,4 +202,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/k-subikshan/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/k-subikshan/leetcode/tree/master/0232-implement-queue-using-stacks) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/k-subikshan/leetcode/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/k-subikshan/leetcode/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/k-subikshan/leetcode/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
