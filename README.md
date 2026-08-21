@@ -227,4 +227,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/k-subikshan/leetcode/tree/master/0238-product-of-array-except-self) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/k-subikshan/leetcode/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
