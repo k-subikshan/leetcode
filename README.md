@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/k-subikshan/leetcode/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/k-subikshan/leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/k-subikshan/leetcode/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/k-subikshan/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/k-subikshan/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/k-subikshan/leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/k-subikshan/leetcode/tree/master/0169-majority-element) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/k-subikshan/leetcode/tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/k-subikshan/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/k-subikshan/leetcode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/k-subikshan/leetcode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/k-subikshan/leetcode/tree/master/0205-isomorphic-strings) |
@@ -233,4 +235,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/k-subikshan/leetcode/tree/master/0175-combine-two-tables) |
 | [0182-duplicate-emails](https://github.com/k-subikshan/leetcode/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/k-subikshan/leetcode/tree/master/0183-customers-who-never-order) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/k-subikshan/leetcode/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
