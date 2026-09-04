@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/k-subikshan/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/k-subikshan/leetcode/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/k-subikshan/leetcode/tree/master/0704-binary-search) |
+| [0881-boats-to-save-people](https://github.com/k-subikshan/leetcode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/k-subikshan/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1598-crawler-log-folder](https://github.com/k-subikshan/leetcode/tree/master/1598-crawler-log-folder) |
 | [1748-sum-of-unique-elements](https://github.com/k-subikshan/leetcode/tree/master/1748-sum-of-unique-elements) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/k-subikshan/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/k-subikshan/leetcode/tree/master/0392-is-subsequence) |
 | [0844-backspace-string-compare](https://github.com/k-subikshan/leetcode/tree/master/0844-backspace-string-compare) |
+| [0881-boats-to-save-people](https://github.com/k-subikshan/leetcode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/k-subikshan/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [2000-reverse-prefix-of-word](https://github.com/k-subikshan/leetcode/tree/master/2000-reverse-prefix-of-word) |
 ## String
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/k-subikshan/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/k-subikshan/leetcode/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/k-subikshan/leetcode/tree/master/0645-set-mismatch) |
+| [0881-boats-to-save-people](https://github.com/k-subikshan/leetcode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/k-subikshan/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Divide and Conquer
 |  |
@@ -322,4 +325,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/k-subikshan/leetcode/tree/master/0257-binary-tree-paths) |
+## Greedy
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/k-subikshan/leetcode/tree/master/0881-boats-to-save-people) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/k-subikshan/leetcode/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
