@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/k-subikshan/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/k-subikshan/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/k-subikshan/leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/k-subikshan/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/k-subikshan/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/k-subikshan/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/k-subikshan/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/k-subikshan/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/k-subikshan/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/k-subikshan/leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/k-subikshan/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/k-subikshan/leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/k-subikshan/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/k-subikshan/leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/k-subikshan/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/k-subikshan/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/k-subikshan/leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/k-subikshan/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/k-subikshan/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/k-subikshan/leetcode/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/k-subikshan/leetcode/tree/master/0441-arranging-coins) |
@@ -145,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/k-subikshan/leetcode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/k-subikshan/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/k-subikshan/leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/k-subikshan/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/k-subikshan/leetcode/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/k-subikshan/leetcode/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/k-subikshan/leetcode/tree/master/0645-set-mismatch) |
@@ -213,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/k-subikshan/leetcode/tree/master/0141-linked-list-cycle) |
+| [0287-find-the-duplicate-number](https://github.com/k-subikshan/leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Queue
 |  |
 | ------- |
@@ -341,4 +346,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/k-subikshan/leetcode/tree/master/0881-boats-to-save-people) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/k-subikshan/leetcode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
