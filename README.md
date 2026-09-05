@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/k-subikshan/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/k-subikshan/leetcode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/k-subikshan/leetcode/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/k-subikshan/leetcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/k-subikshan/leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/k-subikshan/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/k-subikshan/leetcode/tree/master/0074-search-a-2d-matrix) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/k-subikshan/leetcode/tree/master/0054-spiral-matrix) |
 | [0844-backspace-string-compare](https://github.com/k-subikshan/leetcode/tree/master/0844-backspace-string-compare) |
 | [2073-time-needed-to-buy-tickets](https://github.com/k-subikshan/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Design
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/k-subikshan/leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/k-subikshan/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/k-subikshan/leetcode/tree/master/0074-search-a-2d-matrix) |
 ## Breadth-First Search
