@@ -5,12 +5,12 @@ class Solution {
         for(int i=0;i<k;i++){
             sum+=nums[i];
         }
-        mavg=sum/k;
+        mavg=sum;
         int n=nums.length;
         for(int i=k;i<n;i++){
             sum=sum-nums[i-k]+nums[i];
-            mavg=Math.max(sum/k,mavg);
+            mavg=Math.max(sum,mavg);
         }
-        return mavg;
+        return mavg/k;
     }
 }
