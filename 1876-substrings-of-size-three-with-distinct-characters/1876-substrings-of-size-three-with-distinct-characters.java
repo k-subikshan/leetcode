@@ -1,22 +1,14 @@
 class Solution {
     public int countGoodSubstrings(String s) {
-        char[] c=s.toCharArray();
-        int count=0;
-        for(int i=0;i<=s.length()-3;i++){
-            if(check(i,(i+3),s)){
-                count++;
+        char[] str = s.toCharArray();
+        final int n = str.length;
+        int ans = 0;
+
+        for(int i = 0; i < n - 2; i++) {
+            if((str[i] != str[i + 1]) && (str[i] != str[i + 2]) && (str[i + 1] != str[i + 2])) {
+                ans++;
             }
         }
-       return count;
-    }
-    public boolean check(int s,int e,String str){
-        HashSet<Character> a=new HashSet<>();
-        for(int i=s;i<e;i++){
-            if(a.contains(str.charAt(i))){
-                return false;
-            }
-            a.add(str.charAt(i));
-        }
-        return true;
+        return ans;
     }
 }
