@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/k-subikshan/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/k-subikshan/leetcode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/k-subikshan/leetcode/tree/master/0404-sum-of-left-leaves) |
+| [2236-root-equals-sum-of-children](https://github.com/k-subikshan/leetcode/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/k-subikshan/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/k-subikshan/leetcode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/k-subikshan/leetcode/tree/master/0404-sum-of-left-leaves) |
+| [2236-root-equals-sum-of-children](https://github.com/k-subikshan/leetcode/tree/master/2236-root-equals-sum-of-children) |
 ## Bracket Sequences
 |  |
 | ------- |
