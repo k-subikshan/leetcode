@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0441-arranging-coins](https://github.com/k-subikshan/leetcode/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/k-subikshan/leetcode/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/k-subikshan/leetcode/tree/master/1025-divisor-game) |
+| [1323-maximum-69-number](https://github.com/k-subikshan/leetcode/tree/master/1323-maximum-69-number) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/k-subikshan/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Dynamic Programming
 |  |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/k-subikshan/leetcode/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/k-subikshan/leetcode/tree/master/0881-boats-to-save-people) |
+| [1323-maximum-69-number](https://github.com/k-subikshan/leetcode/tree/master/1323-maximum-69-number) |
 ## Timsort
 |  |
 | ------- |
